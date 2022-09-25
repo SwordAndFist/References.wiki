@@ -66,3 +66,7 @@ Pinan Godan
 Naihanchi Shodan
 
 * [Zenpo Shimabukuro - Seibukan](https://www.youtube.com/watch?v=iHUJAn4XhO8)
+
+# Uechi Ryu
+
+tbd
